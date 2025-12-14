@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lance Jadraque | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #fafafa;
+      --bg-soft: #ffffff;
+      --accent: #c9a24d;
+      --text: #1a1a1a;
+      --muted: #6f6f6f;
+      --border: rgba(0,0,0,0.08);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--bg-soft);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      max-width: 1200px;
+      margin: auto;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+    }
+
+    .nav ul {
+      list-style: none;
+      display: flex;
+      gap: 28px;
+      font-size: 13px;
+      letter-spacing: 1px;
+      color: var(--muted);
+    }
+
+    .nav li:hover {
+      color: var(--accent);
+      cursor: pointer;
+    }
+
+    section {
+      padding: 100px 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .eyebrow {
+      text-align: center;
+      font-size: 11px;
+      letter-spacing: 3px;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .title {
+      font-family: 'Playfair Display', serif;
+      font-size: 44px;
+      text-align: center;
+      margin-bottom: 14px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: var(--muted);
+      max-width: 620px;
+      margin: auto;
+    }
+
+    .divider {
+      width: 70px;
+      height: 1px;
+      background: var(--border);
+      margin: 30px auto 0;
+      position: relative;
+    }
+
+    .divider::after {
+      content: "✦";
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--bg);
+      padding: 0 10px;
+      color: var(--accent);
+    }
+
+    .grid {
+      margin-top: 70px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 32px;
+    }
+
+    .card {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+    }
+    /* IMPORTANT: prevent profile image stretch */
+    .card img:not(.profile-img) {
+      width: 100%;
+      display: block;
+    }
+
+
+     /* MEDIUM PROFILE BOX */
+    .profile-card {
+      max-width: 420px;
+      margin: 0 auto;
+      text-align: center;
+    
+    }
+    /* PROFILE IMAGE */
+    .profile-img {
+      width: 200px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10%;
+      margin: 30px auto 40px;
+      display: block;
+      border: 3px solid var(--border);
+    }
+
+    .card-content {
+      padding: 22px;
+    }
+
+    .card h3 {
+      font-size: 16px;
+      margin-bottom: 6px;
+    }
+
+    .card span {
+      font-size: 12px;
+      color: var(--accent);
+    }
+
+    .card p {
+      font-size: 14px;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    @media (max-width: 900px) {
+      .title {
+        font-size: 34px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <h1>Lance Jadraque</h1>
+    <ul>
+      <li>About</li>
+      <li>Certificates</li>
+      <li>Highlights</li>
+      <li>Journal</li>
+      <li>Contact</li>
+    </ul>
+  </div>
+</header>
+
+<!-- ABOUT ME -->
+<section>
+  <div class="container">
+    <p class="eyebrow">PROFILE</p>
+    <h2 class="title">About Me</h2>
+    <p class="subtitle">A short introduction about who I am and my aspirations.</p>
+    <div class="divider"></div>
+
+    <div class="grid">
+      <div class="card" style="text-align:center;">
+        <img src="lance.jpg" alt="Profile Photo" class="profile-img">
+        <div class="card-content">
+          <h3>Lance Jadraque</h3>
+          <span>BS Information Technology Student</span>
+          <p>
+            I am a third-year Information Technology student with interests in
+            software development, networking, and emerging technologies. I aim
+            to continuously improve my skills through hands-on experience,
+            certifications, and real-world learning opportunities.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section>
+  <div class="container">
+    <p class="eyebrow">ACHIEVEMENTS</p>
+    <h2 class="title">Certificates</h2>
+    <p class="subtitle">Milestones that reflect my academic growth.</p>
+    <div class="divider"></div>
+
+    <div class="grid">
+      <div class="card">
+        <img src="download.png">
+        <div class="card-content">
+          <h3>Information Management</h3>
+          <span>Academic Certificate · 2025</span>
+          <p>Focused on data organization and database fundamentals.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="certificate.jpg">
+        <div class="card-content">
+          <h3>Educational Tour</h3>
+          <span>Learning Experience · 2025</span>
+          <p>Recognized participation in an educational immersion program.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATIONAL HIGHLIGHTS -->
+<section>
+  <div class="container">
+    <p class="eyebrow">EXPERIENCE</p>
+    <h2 class="title">Educational Highlights</h2>
+    <p class="subtitle">Key moments from the educational tour.</p>
+    <div class="divider"></div>
+
+    <div class="grid">
+      <div class="card"><img src="boholywood.jpg"><div class="card-content"><h3>Bohollywood</h3><span>Tourist Spot</span><p>Bohollywood is a vibrant cultural landmark in Bohol that celebrates local creativity and showcases the rich heritage of the region through art and performances.</p></div></div>
+      <div class="card"><img src="manmadeforest.jpg"><div class="card-content"><h3>Bilar Forest</h3><span>Nature</span><p>The Man-Made Forest in Bohol is a dense, two-kilometer stretch of towering mahogany trees forming a lush, green tunnel that showcases nature’s beauty and local conservation efforts.</p></div></div>
+      <div class="card"><img src="chocolatehills.jpg"><div class="card-content"><h3>Chocolate Hills</h3><span>Nature Landmark</span><p>A unique geological formation in Bohol, consisting of hundreds of symmetrical, grass-covered limestone mounds that turn brown in the dry season, resembling chocolate drops.</p></div></div>
+      <div class="card"><img src="sto.nino.jpg"><div class="card-content"><h3>Colegio del Santo Niño</h3><span>Historical</span><p>One of the oldest institutions in Cebu, providing quality Catholic-based education and holistic development.</p></div></div>
+      <div class="card"><img src="stonino.jpg"><div class="card-content"><h3>Basilica Minore del Santo Niño de Cebu</h3><span>Historical</span><p>A major religious landmark in Cebu symbolizing the introduction of Christianity in the Philippines.</p></div></div>
+      <div class="card"><img src="magellan.jpg"><div class="card-content"><h3>Magellan Shrine</h3><span>Historical</span><p>Marks the historic site where Ferdinand Magellan was killed in 1521 during the Battle of Mactan.</p></div></div>
+      <div class="card"><img src="lapulapu.jpg"><div class="card-content"><h3>Magellan Cross Monument</h3><span>Historical</span><p>A symbol of the arrival of Christianity in the Philippines located in Cebu City.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNAL -->
+<section>
+  <div class="container">
+    <p class="eyebrow">REFLECTION</p>
+    <h2 class="title">Journal</h2>
+    <p class="subtitle">Insights from industry and educational visits.</p>
+    <div class="divider"></div>
+
+    <div class="grid">
+      <div class="card"><img src="worldtech.jpg"><div class="card-content"><h3>WorldTech</h3><span>Industry</span><p>Worldtech Information Solutions in Cebu helped me better understand my career direction as a third-year IT student who was still exploring different specializations. The career counselors emphasized the value of globally recognized IT certifications like ITIL, CompTIA, and Cisco, and their success stories made international IT careers feel achievable.</p></div></div>
+      <div class="card"><img src="codechum.jpg"><div class="card-content"><h3>CodeChum</h3><span>Programming</span><p>Using CodeChum has significantly improved my programming skills by providing instant feedback that helps me learn and correct mistakes faster. Its self-paced, practical exercises across multiple languages have strengthened my problem-solving and debugging abilities while boosting my confidence in programming</p></div></div>
+      <div class="card"><img src="rivan.jpg"><div class="card-content"><h3>Rivan IT</h3><span>Training</span><p>My visit to Rivan IT showed me the importance of hands-on training through exposure to real networking equipment and professional lab environments. The instructors’ global experiences highlighted how specialized training and certifications are essential for Filipino IT professionals to be competitive worldwide.</p></div></div>
+      <div class="card"><img src="cdrmmo.jpg"><div class="card-content"><h3>CDRRMO</h3><span>Public Service</span><p>Visiting the CDRRMO in Bohol helped me understand how technology, coordination, and preparedness are vital in effective disaster management. This experience showed me that IT skills can be applied in public service, where accurate information and rapid communication can help save lives.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 Lance Jadraque. All rights reserved.
+</footer>
+
+</body>
+</html>
